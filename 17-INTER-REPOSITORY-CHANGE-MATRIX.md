@@ -4,7 +4,7 @@ Goal: preserve domain ownership instead of putting everything in the new DaaT re
 
 | Repository | Existing source baseline | Proposed changes | Explicit non-change |
 |---|---|---|---|
-| **DaaT (this repo)** | Documentation only | Mapping profile DSL, measurement, CLI, test harness, boundary library/adapter glue, optional runtime journal | No duplicate IK transport or Kristal semantics |
+| **DaaT (this repo)** | Offline library and injected security gates | Mapping profile DSL, measurement, CLI, test harness, boundary library/adapter glue, optional runtime journal | No duplicate IK transport or Kristal semantics |
 | **Interaction-Kernel** | `adapters/daat/`, `contracts/profiles/kristal/...`, IK envelope/receipt owner code | Add approved generic external profiles if necessary; update IK adapter integration; contract lock and tests | Do not relabel `kristal.build.request/2.0.0` as generic; do not silently change `ik/1.1` semantics |
 | **Kristal-Framework** | Portable v6, additive v7 and later layers, `DaaT-Boundary.md` | Publish/test owner-approved native connector capabilities; align pin matrix; document explicit new meta-artifact profiles when needed | Do not let DaaT mint semantic IDs or define evidence recognition |
 | **kOA_Digital_Ecosystem** | Knowledge boundary documentation and repo inventory | Update architecture inventory and integration diagrams to reflect generic external DaaT capability after acceptance | Do not imply current generic gateway already deployed |
@@ -42,3 +42,12 @@ Goal: preserve domain ownership instead of putting everything in the new DaaT re
 - Receipt/evidence references return along the accepted contract.
 
 If no approved Orgo/IK event profile exists, **do not fake one**. Write the required IK/Orgo ADR and test fixtures instead.
+
+## Security owner integration assignments (v0.3)
+
+- **Konfid**: Validate request/response field shape, service and actor authentication, downstream kOA policy expiry, obligation vocabulary, reason codes, real policy transport. DaaT only implements local PEP contract conformance.
+- **kOA**: Publish policy decision validity and authoritative Audit Broker contract; security governance owner, not DaaT.
+- **Kontainer**: Owner integration option for secured Kristal artifact packaging; DaaT cannot reinterpret cryptographic promises.
+- **KonnaxionDiag / LevelUpDiag-Orgo**: Independent diagnostic and release gates; tests must not self-issue certification.
+- **Interaction Kernel**: External ingress profile, delivery receipts, correlation, rejection behavior and eventually generalized transport admission.
+- **DaaT**: Enforce the bound policy result, mapping allowlist, operator/resource limits and scoped audit record. No service credentials to all systems.

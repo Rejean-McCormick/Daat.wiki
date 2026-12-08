@@ -1,5 +1,34 @@
 # Architecture and authority placement
 
+> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+
+## Two distinct lanes in the 0.5.0 source tree
+
+The previous mapping/admission tools are preserved; the new **information bridge** is a local context-preparation lane. Do not route its output into the older Kristal chain simply because both live in one package.
+
+```text
+Explicit source selection and rights declaration
+  -> bounded ingestion / source revision / locators
+  -> normalized records, fragments and candidate links
+  -> disclosure-filtered context selection
+  -> local JSON + Markdown + prompt + integrity report
+  -> manually transferred AI prompt (optional)
+  -> untrusted JSON response, citation verification, human review
+  X no Kristal admission, activation or publication
+```
+
+| Implementation area | Code path under `src/daat/` | Boundary |
+|---|---|---|
+| Studio and CLI | `information_bridge/gui.py`, `information_bridge/cli.py` | Operator selection; no browser session collection |
+| Registry, ingestion and collection | `information_bridge/registry.py`, `ingest.py`, `collection.py` (same directory) | Local sources and explicit imports; registry is not access authority |
+| Network, office and batching | `information_bridge/network.py`, `office.py`, `batching.py` | Generic bounded ports and parsing, not provider-certified connectors |
+| Context and AI review | `information_bridge/context.py`, `ai_review.py` | Local output and response verification, not scientific truth |
+| Sync and diagnostics | `information_bridge/sync.py`, `diagnostic.py` | Local metadata/checkpoints, not an owner scheduler |
+
+The target host identity/PEP, source custody and owner connectors are separate authorities. The new context schema is local/proposed, not an adopted IK wire contract. [Information Bridge 0.5.0](Information-Bridge-0.5.0) describes the usable path; the target diagram below remains a design reference.
+
+**Source basis (7 December snapshot):** `Daat/docs/pont-information/02-ARCHITECTURE-ET-RESPONSABILITES.md`; `Daat/docs/pont-information/IMPLEMENTATION-0.5.0.md`; `Daat/src/daat/information_bridge/gui.py`; `Daat/src/daat/information_bridge/cli.py`; `Daat/src/daat/information_bridge/registry.py`; `Daat/src/daat/information_bridge/ingest.py`; `Daat/src/daat/information_bridge/collection.py`; `Daat/src/daat/information_bridge/network.py`; `Daat/src/daat/information_bridge/office.py`; `Daat/src/daat/information_bridge/batching.py`; `Daat/src/daat/information_bridge/context.py`; `Daat/src/daat/information_bridge/ai_review.py`; `Daat/src/daat/information_bridge/sync.py`; `Daat/src/daat/information_bridge/diagnostic.py`. Source inspection only; no fresh test run.
+
 ## Target logical picture (PROPOSAL)
 
 ```text

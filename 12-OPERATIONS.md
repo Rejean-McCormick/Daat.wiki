@@ -1,5 +1,27 @@
 # Operations, observability and rollback
 
+## Local execution and inspection (0.5.0, source FR)
+
+> Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Exécuter et inspecter
+
+Sous Windows, double-cliquer sur `LANCER_DAAT_PONT_INFORMATION.pyw` dans `C:\mycode\Interaction-Kernel\Daat`. Python/Tkinter doivent être installés; `pythonw.exe` évite la console de lancement. Ajouter les sources dans l'onglet **Sources**, confirmer explicitement les permissions, fournir la question et choisir le dossier de sortie. L’application ne contacte pas Medium, PhilPapers, ChatGPT ou un autre serveur et ne recueille aucune session de navigateur.
+
+CLI dans le dépôt après installation (`pip install -e '.[dev,pdf]'` ; `pypdf` optionnel) :
+
+```bash
+python -m daat.information_bridge.cli catalog --query phil
+python -m daat.information_bridge.cli plan --platform medium
+python -m daat.information_bridge.cli diagnose
+python -m daat.information_bridge.cli build --job examples/information-bridge/example-job.json --root examples/information-bridge --out /tmp/daat-demo-export
+python -m daat.information_bridge.cli verify --dir /tmp/daat-demo-export
+python -m daat.information_bridge.cli response-template --dir /tmp/daat-demo-export
+python -m daat.information_bridge.cli build-batch --job examples/information-bridge/example-job.json --root examples/information-bridge --out /tmp/daat-demo-shards
+```
+
+L'exemple utilise **uniquement des données fictives**, avec déclarations de droits fictives. Il ne doit jamais servir comme preuve de permission pour une vraie publication. Sur Windows, remplacer `/tmp` par un dossier de sortie choisi **hors du dépôt**; chaque export demande un dossier neuf. La GUI collecte directement la sélection en mémoire; elle n’enregistre pas le texte collé dans un manifeste temporaire. Elle prend aussi en charge l’ajout multi-fichiers avec droits explicitement déclarés, la vérification de la réponse JSON de ChatGPT, un prompt de correction et l’export local d’un audit non canonique. Chaque dossier exporte en plus `feedback.json` et `FEEDBACK-DAAT.md` pour les constats actionnables.
+
 ## Default footprint
 
 Ship DaaT first as **local library + CLI + IK integration adapter**, not a new online platform. A persistent service is an optional later deployment choice. Never presume public Internet exposure. Host, tenant and trust settings belong to the deployment owner.

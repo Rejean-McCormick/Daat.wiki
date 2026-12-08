@@ -101,3 +101,16 @@ Claimed readiness level:
 8. No secret, raw student data or unauthorized artifact is published.
 
 Passing only steps 1–3 means *mapper prototype*, not an interoperable deployed system.
+
+## SECURITY v0.3 baseline tasks for next AI agent
+
+1. Preserve tested `SecurityGate` fail-closed behavior and add property/adversarial tests.
+2. Integrate *real* authenticated Konfid access decision provider through an owner-approved, bounded, TLS-verified transport; no fake/default allow.
+3. Implement workload JWT and actor assertion verification in the **host-owned auth adapter** using owner-approved trust anchors; preserve independent service/actor principals.
+4. Integrate kOA Audit Broker with durable receipts, canonical evidence and privacy-safe retention; do not use test sinks.
+5. Add owner-verified artifact byte/digest retrieval with opaque locators; no arbitrary URL fetching.
+6. Coordinate IK-owner external ingress ADR/profile and actual delivery TCK; no new DaaT wire protocol.
+7. Implement persistent, atomic journal, outbox and replay reconciliation; test process crash at every state boundary.
+8. Run independent security and ecosystem diagnostics, supply-chain attestation and release-set authorization prior to deployment.
+
+The above is backlog, **not shipped runtime functionality**.

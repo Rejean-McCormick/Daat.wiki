@@ -1,5 +1,7 @@
 # Implementation status — v0.3.0, 2026-10-12
 
+> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+
 The v0.1 Markdown specifications remain design guidance; v0.3 now ships an **offline Python library/CLI with injected security enforcement**. This file supersedes earlier statements that the repository contains no code, but does not imply deployment readiness.
 
 | Area | Real implementation | Evidence | Limit |

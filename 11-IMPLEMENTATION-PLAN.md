@@ -1,6 +1,8 @@
 # Incremental construction plan for DaaT
 
-This document defines implementable milestones for an AI agent or engineering team. Each step has an explicit result and exit criteria. It is **not** a claim that the code already exists in this documentation-only repository.
+> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+
+This document defines implementable milestones for an AI agent or engineering team. Each step has an explicit result and exit criteria. This page preserves the original milestone plan; the offline Python library v0.3.0 now exists (see [19](19-IMPLEMENTATION-STATUS.md)).
 
 ## Milestone 0 — Governance and exact baseline (P0)
 
@@ -90,3 +92,8 @@ SDK + external developer self-service
          |
 Optional operational service hardening
 ```
+
+<!-- daat-universal-onramp-wiki-2026-11-13 -->
+## Universal onramp coding plan — later target
+
+The historical milestone plan above is retained for compatibility. The current **next-step development plan** is [33 — Coding roadmap](33-CODING-ROADMAP.md) with [26 — Architecture](26-UNIVERSAL-DATA-ONRAMP.md), [31 — Pilots](31-PILOT-PLAYBOOKS.md) and [32 — Acceptance](32-TEST-AND-THREAT-PLAN.md). All future changes remain `TARGET_DESIGN` until code and owner-tested evidence exist.

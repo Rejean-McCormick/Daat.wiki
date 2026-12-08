@@ -1,5 +1,9 @@
 # Conformance and verification (TCK)
 
+## Independent snapshot rerun — 2026-12-08
+
+`PYTHONPATH=src python -m pytest -o addopts='' -q` in an isolated Linux copy passed **357 tests**. This is the supplied 0.5.0 source suite, not evidence of a live hosted integration, admission into Kristal or an external provider deployment.
+
 ## Scope and principles
 
 Tests must distinguish **correct schema shape**, **correct authorization**, **correct semantic preservation** and **correct integration behavior**. A document, mock or golden fixture alone is not proof of a deployed service.
@@ -69,7 +73,7 @@ Use exact owner schema and validator with format checking; tests in this propose
 - `integration_beta`: C1–C4 against real pinned owner implementations in isolated test environment, no sensitive data.
 - `production_candidate`: independent security review, operator runbook, recovery/rollback drills, profiling, monitoring and sign-off from each contract owner.
 
-## Build/CI commands (planned, NOT asserted to exist)
+## Build/CI commands (historical draft — actual CLI listed below)
 
 ```bash
 python -m pytest tests/unit tests/contract tests/security
@@ -80,3 +84,17 @@ python -m daat.cli alignment-report --profile mappings/example/.../profile.json
 ```
 
 Implementers must update this section to reflect actual CLI once built; do not falsely claim these commands already run.
+
+## Implemented v0.2.0 commands
+
+```bash
+python -m pip install -e ".[dev]"
+daat verify-contracts
+daat validate-mapping mappings/native/profile.json
+daat map mappings/foreign-inventory/profile.json mappings/foreign-inventory/examples/golden.input.json
+daat alignment-report mappings/foreign-inventory/profile.json
+daat validate-build examples/ik-build-envelope.json
+python -m pytest -q
+```
+
+Passing these tests qualifies the local library only. They do not validate real external integration C4 or cryptographic trust.

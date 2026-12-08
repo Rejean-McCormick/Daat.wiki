@@ -30,4 +30,19 @@ These decisions are blocking only for affected milestones. An AI engineer should
 
 ## Decision workflow
 
-Write an ADR with context, options, selected recommendation, contract impact, backward compatibility, risks, test plan and responsible approver. No silent compatibility change is allowed based only on AI preference. See proposed [ADRs](ADR-0001-DAAT-PURPOSE.md).
+Write an ADR with context, options, selected recommendation, contract impact, backward compatibility, risks, test plan and responsible approver. No silent compatibility change is allowed based only on AI preference. See proposed ADRs (`docs/decisions`).
+
+## v0.3 owner security decisions awaiting approval
+
+- Confirm actor service-principal representation and binding to Konfid and kOA policy (no guessed identity).
+- Confirm DaaT policy ALLOW expiry support: local PEP requires `valid_until <= 120 seconds` and rejects missing expiry. Konfid response currently allows null.
+- Confirm source ownership proof, referenced artifact byte/digest verification and approved locator resolution policy.
+- Confirm host-owned authenticated Konfid RPC, kOA policy and kOA Audit Broker commit/receipt semantics.
+- Confirm semantics and release scope of a **generic IK external ingress profile**; no wire handler shipped.
+- Agree durable idempotency, outbox/reconciliation and error/blocked receipt policy before service deployment.
+- Complete upstream license and dependency pin reviews before public publication.
+
+<!-- daat-universal-onramp-docs-2026-11-13 -->
+## Additional onramp dependencies (proposal; 2026-11-13)
+
+The implementation order and blocked decision owners for the proposed universal onramp are consolidated in [33 — Coding roadmap](33-CODING-ROADMAP). In particular, the generic external IK ingress, DaaT↔Médiathèque disclosure, Framework/Kit/diK v11 compatibility, OSS licenses/source rights, and host-backed Konfid/audit/replay **remain separate owner decisions**. [Proposed ADR-0004](ADR-0004-UNIVERSAL-ONRAMP-KINTSUGI) cannot approve another owner's transport, semantic or publication contracts.

@@ -19,3 +19,17 @@
 ### No production claims
 
 This release cannot attest to real OIDC/JWT verification, live policy and audit, deployment firewall, real artifact digests or native Kristal correctness. All synthetic actors, policy responders and integrity verifiers in tests/examples are explicit fakes.
+
+## 0.5.0 safe states (source FR)
+
+> Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Interdits et états sûrs
+
+- Ne jamais inférer le droit de divulgation à partir d'un `200 OK`, login ou reçu de stockage.
+- Ne pas contourner un paywall Medium, aspirer une session navigateur ou obtenir des cookies.
+- PhilPapers/OAI = **métadonnées disponibles**, pas texte intégral implicite.
+- La sélection `manual_paste` exige une attestation de l'utilisateur et ne confère aucune autorité externe.
+- La permission `operator_asserted` permet de préparer localement un prompt *manuel*, pas d'activer un fournisseur IA automatiquement. L’interface ne transmet rien.
+- Aucune création de KQ/KP/KA/KS ni écriture vers Kit ou publication.
+- Les vrais connecteurs ne peuvent être `operational` qu'après tests avec les hôtes et droits associés.

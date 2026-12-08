@@ -1,5 +1,9 @@
 # DaaT v0.3.0 — Reproducible release evidence
 
+## Rerun of supplied 0.5.0 code
+
+The V10 offline rerun on 2026-12-08 passed 357 pytest tests. The original release evidence below retains its scope. No external producer/consumer deployment or permission is inferred. See [Conformance and Tests](09-CONFORMANCE-AND-TESTS).
+
 **Date:** 2026-10-12. **Scope:** local synthetic/offline library, not production-certified.
 
 | Check | Local result |

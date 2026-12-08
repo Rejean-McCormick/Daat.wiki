@@ -2,6 +2,14 @@
 
 **Status:** architectural example, deliberately not a claim of executable current code.
 
+## Real receiver adoption gate
+
+> Source: `docs/35-OFFLINE-ONRAMP-IMPLEMENTATION-0.4.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Implementation gate for future real integration
+
+To enable live ingestion for a given family, require: owner-approved exact source disclosure permission; chosen and pinned adapter/worker + its OSS license and sandbox; host-authenticated workload and actor; Konfid-backed policy with audit; immutable source reference and ownership verifier; a reviewed DaaT mapping; applicable source-custody handoff; review in diK/Kristalizer and explicit Framework/Kit interface; independent bilateral qualification before a production claim. Do not use `kristal.build.request/2.0.0` as a generic upload command.
+
 ## Context
 
 A foreign inventory app called `supply-bridge` uses an independent inventory domain. An authorized partner wants to expose a **read-only stock snapshot** to a consumer in the ecosystem. This is a hypothetical capability; a named IK profile and recipient API must be accepted by their contract owners **before** actual execution.

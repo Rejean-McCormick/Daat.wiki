@@ -1,45 +1,45 @@
 # DaaT — GitHub Wiki
 
-**Interoperability without enforced uniformity.** A minimal or extensive DaaT adapter can connect an external application. The mapping burden expresses scoped distance from shared contracts, never application quality.
+> **Référentiel multilingue :** la cible et le registre des travaux sont distincts des preuves d’implémentation.
 
-**Status:** documentation specification only; an IK Kristal reference adapter exists, but a generic DaaT service is not yet demonstrated.
+- [Architecture multilingue cible](Architecture-multilingue-cible)
 
-## Documentation
+**Interopérabilité sans uniformité obligatoire.** DaaT est la frontière de mapping et d’admission de sources externes vers les contrats autorisés de l’écosystème kOA.
 
-- [Document status](00-DOCUMENT-STATUS.md)
-- [Upstream evidence](01-SOURCE-BASELINE.md)
-- [Vision & invariants](02-VISION-AND-INVARIANTS.md)
-- [Architecture](03-ARCHITECTURE.md)
-- [Contracts & versions](04-CONTRACTS-AND-VERSIONS.md)
-- [Security](05-ADMISSION-AND-SECURITY.md)
-- [Mapping profiles](06-MAPPING-PROFILES.md)
-- [Alignment metrics](07-ALIGNMENT-METRICS.md)
-- [Runtime](08-RUNTIME-AND-LIFECYCLE.md)
-- [Conformance / TCK](09-CONFORMANCE-AND-TESTS.md)
-- [Developer guide](10-EXTERNAL-DEVELOPER-GUIDE.md)
-- [Implementation plan](11-IMPLEMENTATION-PLAN.md)
-- [Operations](12-OPERATIONS.md)
-- [Scenarios](13-REFERENCE-SCENARIOS.md)
+**Current snapshot: 0.5.0 — local information bridge candidate (December 7, 2026).** The local Studio and CLI build rights-filtered source-grounded Context Bundles, verify exports and review manually supplied JSON answers. The earlier 0.4.x offline paths remain available. No deployed IK service, automatic ChatGPT transfer, owner approval, Kristal admission or publication. The 89 profiles / 36 families are a research registry, not operational connector certification.
+
+- [[Information-Bridge-0.5.0]] — current local workflow and operator guide.
+- [[Context-Bundles-and-Rights]] — artifacts, review and trust boundaries.
+
+## Architecture reading path
+
+[Architecture and authority](03-ARCHITECTURE) · [Process and handoffs](29-PROCESS-AND-HANDOFFS) · [Context Bundles and rights](Context-Bundles-and-Rights)
+
+## Start here — universal data onramp
+
+- [Universal onramp: product and ownership](26-UNIVERSAL-DATA-ONRAMP.md)
+- [Source taxonomy and adapters](27-SOURCE-TAXONOMY-AND-REGISTRY.md)
+- [Kintsugi / open-source strategy](28-KINTSUGI-OSS-INTEGRATION.md)
+- [Processing journey and owner handoffs](29-PROCESS-AND-HANDOFFS.md)
+- [Native Kristal standards and provenance](30-KRISTAL-STANDARDS-AND-PROVENANCE.md)
+- [Pilots: PDF, Git, bibliography, Acomba](31-PILOT-PLAYBOOKS.md)
+- [Threats, negative tests, TCK](32-TEST-AND-THREAT-PLAN.md)
+- [Coding roadmap and acceptance gates](33-CODING-ROADMAP.md)
+- [Source and owner traceability](34-OWNER-SOURCE-TRACEABILITY.md)
+- [36 source-family landscape](35-SOURCE-FAMILY-LANDSCAPE.md)
+
+## Actual implementation and hard boundaries
+
+- [Historical implementation status — v0.3.0](19-IMPLEMENTATION-STATUS.md)
+- [Admission/security](20-SECURITY-BOUNDARY.md)
+- [Source custody and owner boundaries](25-SOURCE-CUSTODY-BOUNDARY.md)
 - [Open decisions](14-OPEN-DECISIONS.md)
-- [AI build backlog](15-AI-BUILD-BACKLOG.md)
-- [Glossary](16-GLOSSARY.md)
-- [Cross-repo changes](17-INTER-REPOSITORY-CHANGE-MATRIX.md)
-- [External walkthrough](18-WALKTHROUGH-EXTERNAL-INTEGRATION.md)
-- [French vision](00-French-Vision.md)
-- [AI coding instructions](AGENTS.md)
-- [ADR DaaT purpose](ADR-0001-DAAT-PURPOSE.md)
-- [ADR measurement](ADR-0002-ALIGNMENT-MEASUREMENT.md)
-- [ADR IK governance](ADR-0003-IK-PROFILE-GOVERNANCE.md)
+- [Coding instructions](AGENTS.md)
 
-## Executable offline alpha
+## Existing canonical specification
 
-The current repository includes an executable local library and CLI. See [Implementation Status](19-IMPLEMENTATION-STATUS.md) for tests, boundaries and open integration decisions.
+See the [_Sidebar](_Sidebar.md) for pages 00–25, ADRs and contributions. The main owner repository remains **[Daat](https://github.com/Rejean-McCormick/Daat)**; this Wiki is a documentation mirror and never supersedes an approved upstream owner contract.
 
-## Security boundary v0.3
+## Key architectural constraint
 
-- [Security enforcement boundary](20-SECURITY-BOUNDARY)
-- [Konfid contract alignment](21-KONFID-CONTRACT-ALIGNMENT)
-- [External mapping API](22-EXTERNAL-MAPPING-GUIDE)
-- [Threat and trust matrix](23-THREAT-AND-TRUST-MATRIX)
-
-**Status:** local Python security gates tested; no production IdP, Konfid transport, audit broker or IK external ingress endpoint shipped.
+DaAT acquires **no authority** to mint KQ/KP/KA/KS identities, to bypass Mediathèque permissions, to publish a Kristal, to replace Interaction-Kernel transport, or to turn optional PROV-O / RO-Crate exports into an alternative canonical model.

@@ -1,7 +1,9 @@
 # Specification precedence and document status
 
+> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+
 **Release:** `0.1.0-draft` (2026-10-12)  
-**Nature:** Build-oriented Markdown documentation only.
+**Nature:** historical v0.1 specification baseline; v0.3.0 offline Python library/CLI status is recorded in [19](19-IMPLEMENTATION-STATUS.md).
 
 ## Normative precedence
 
@@ -21,3 +23,8 @@ Statements tagged `PROPOSAL` are targets, not claims of implemented code. The wo
 - Exact DaaT mapping schema not yet implemented or owner approved.
 
 Do not select versions or authorities by guesswork.
+
+<!-- daat-universal-onramp-wiki-2026-11-13 -->
+## Onramp documentation baseline — 2026-11-13
+
+Pages [26–35](26-UNIVERSAL-DATA-ONRAMP.md) and [proposed ADR-0004](ADR-0004-UNIVERSAL-ONRAMP-KINTSUGI.md) describe a future, owner-governed universal source-data onramp. They do not adopt new IK ingress profiles, change approved Kristal schemas, grant semantic or publication authority, or claim operational connectors. Historical release `0.1.0-draft` above is not the v0.3.0 library version.

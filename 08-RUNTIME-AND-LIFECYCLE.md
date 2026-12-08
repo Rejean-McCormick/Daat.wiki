@@ -1,5 +1,25 @@
 # Runtime lifecycle, delivery and failures
 
+## Implemented information-bridge scope (0.5.0, source FR)
+
+> Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Périmètre réellement codé
+
+| Domaine | État exact de 0.5.0 | Limite de confiance |
+|---|---|---|
+| Profils et voie d'accès | Registre 89/36, décisions déterministes, refus par défaut | 14 plateformes documentées dans le snapshot de recherche; aucune officiellement certifiée |
+| L1 textes/manuels/export | Texte collé, TXT/MD/HTML, bibliographie RIS/JSON/CSV, CSV/TSV/JSON/JSONL, ZIP Medium HTML; PDF optionnel; Office DOCX/XLSX/PPTX/ODT/EPUB et EML | Extraction textuelle approximative pour formats riches; environnement hôte isolé requis pour sources hostiles |
+| L5 Git | Lecteur local existant à commit immuable, borné, sans hooks | Aucun clone/fetch implicite, aucun secret ne doit être traité |
+| L2/L3 réseau | Transport HTTPS explicite et borné, JSON paginé, RSS/Atom, OAI-PMH et tokens de reprise | **Ports génériques**; contrats propriétaires, droits, comptes, endpoints et réseau hôte non qualifiés; pas de navigateur connecté |
+| L4/L6/L7/L8 | Registre, parcours manuels/fédérés et états bloqués explicites | Dumps entreprise, SQL/ERP live, webhooks et custody restent hôtes/propriétaires |
+| Droits et confidentialité | Lire/copier/conserver/transformer/divulguer séparés; expiration/révocation; source omise si non permise | Attestation utilisateur non authentifiée; aucune substitution à Konfid, IAM/PEP ou licence de fournisseur |
+| Corpus | Identité source/révision, locators, fragments/transformations, dédoublonnage exact/candidat | Dédoublonnage sémantique non certifié, extraction pas garantie sans perte |
+| Contexte ChatGPT | Dossier JSON + Markdown + prompt + CSV + rapport de divulgation + empreintes, partage jamais automatique | Schéma **local proposé**, non wire contract IK; SHA-256 n'est pas une signature |
+| Lots et synchro | Partition des prompts, metadata-checkpoints SQLite par tenant et refus de réactivation d'une source révoquée | Ordonnancement propriétaire, CDC, quotas réels, restauration/retrait distant non validés |
+| ChatGPT manuel | Template de réponse JSON, vérification citations exactes, refus d'identités canoniques, correction | Vérifier une citation ne valide ni la vérité d'une interprétation ni le droit réel de partager |
+| Diagnostics | Diagnostic de couverture 89/36 et preuves d'export; tests R1 locaux | DaaT_Diag séparé non actualisé; R2/R3/R4 et GUI Windows nécessitent validation réelle |
+
 ## Scope
 
 The baseline IK `kristal.build.request/2.0.0` profile is durable, idempotent and requires acceptance and final receipts; output event is `kristal.artifact.ready/2.0.0`. DaaT **must reuse IK wire and delivery semantics**. A generic external-adapter profile needs a separately approved IK capability/version.

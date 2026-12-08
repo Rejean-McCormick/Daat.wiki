@@ -1,28 +1,18 @@
-# DaaT architecture and implementation documentation
+# DaaT Wiki — documentation mirror and development reference
 
-These files form the **canonical build specification** for DaaT. They are intended for human engineers and AI implementation agents; this release ships **no operational DaaT runtime**.
+> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
 
-Read order:
+**Current baseline:** offline DaaT v0.3.0 library/CLI; [19 — Implementation status](19-IMPLEMENTATION-STATUS.md). **Universal onramp:** `TARGET_DESIGN`; pages [26–35](26-UNIVERSAL-DATA-ONRAMP.md).
 
-1. [Source baseline and factual status](01-SOURCE-BASELINE.md)
-2. [Vision/invariants](02-VISION-AND-INVARIANTS.md)
-3. [Architecture/ownership](03-ARCHITECTURE.md)
-4. [Contracts/versions](04-CONTRACTS-AND-VERSIONS.md)
-5. [Admission/security](05-ADMISSION-AND-SECURITY.md)
-6. [Mapping profiles](06-MAPPING-PROFILES.md)
-7. [Alignment metrics](07-ALIGNMENT-METRICS.md)
-8. [Runtime/delivery](08-RUNTIME-AND-LIFECYCLE.md)
-9. [TCK/tests](09-CONFORMANCE-AND-TESTS.md)
-10. [Developer guide](10-EXTERNAL-DEVELOPER-GUIDE.md)
-11. [Implementation plan](11-IMPLEMENTATION-PLAN.md)
-12. [Operations](12-OPERATIONS.md)
-13. [Reference scenarios](13-REFERENCE-SCENARIOS.md)
-14. [Open owner decisions](14-OPEN-DECISIONS.md)
-15. [AI build backlog](15-AI-BUILD-BACKLOG.md)
-16. [Glossary](16-GLOSSARY.md)
-17. [Inter-repository change matrix](17-INTER-REPOSITORY-CHANGE-MATRIX.md)
-18. [External walkthrough](18-WALKTHROUGH-EXTERNAL-INTEGRATION.md)
+This repository mirrors the owner DaaT documentation for reading. The source of truth for implementation lives in [Rejean-McCormick/Daat](https://github.com/Rejean-McCormick/Daat); approved upstream owners retain contract authority. Neither this wiki nor the documentation pack authorizes a new IK ingress or a Kristal publication.
 
-For strict AI implementation constraints, see [../AGENTS.md](AGENTS.md). For a French expression of the product intent, see [fr/VISION.md](00-French-Vision.md). ADRs in [decisions/](ADR-0001-DAAT-PURPOSE.md) are **proposed**, pending owner approval.
+## Reading order
 
-**Normative precedence:** approved upstream owner contracts/ADRs > approved DaaT ADRs > DaaT documentation examples > unapproved illustrative pseudo-contracts. When versions disagree, stop and record the conflict.
+1. [Home](Home.md) and [document status](00-DOCUMENT-STATUS.md)
+2. [Vision](02-VISION-AND-INVARIANTS.md), [architecture](03-ARCHITECTURE.md), [security](20-SECURITY-BOUNDARY.md)
+3. [Universal data onramp](26-UNIVERSAL-DATA-ONRAMP.md), [taxonomy](27-SOURCE-TAXONOMY-AND-REGISTRY.md) and [Kintsugi](28-KINTSUGI-OSS-INTEGRATION.md)
+4. [Kristal standards / provenance](30-KRISTAL-STANDARDS-AND-PROVENANCE.md) and [custody](25-SOURCE-CUSTODY-BOUNDARY.md)
+5. [Pilots](31-PILOT-PLAYBOOKS.md), [negative tests](32-TEST-AND-THREAT-PLAN.md), [coding roadmap](33-CODING-ROADMAP.md)
+6. [Actual implementation status](19-IMPLEMENTATION-STATUS.md), [owner decisions](14-OPEN-DECISIONS.md) and [proposed ADR-0004](ADR-0004-UNIVERSAL-ONRAMP-KINTSUGI.md)
+
+**Normative precedence:** approved upstream owner contracts/ADRs > approved compatible DaaT ADRs > DaaT implementation/docs > nonnormative illustrative examples. Wiki pages are never independent authority.

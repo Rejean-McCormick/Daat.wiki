@@ -1,5 +1,19 @@
 # Admission, authorization, trust and privacy
 
+## Admission versus information-bridge decisions (source FR)
+
+> Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Interdits et états sûrs
+
+- Ne jamais inférer le droit de divulgation à partir d'un `200 OK`, login ou reçu de stockage.
+- Ne pas contourner un paywall Medium, aspirer une session navigateur ou obtenir des cookies.
+- PhilPapers/OAI = **métadonnées disponibles**, pas texte intégral implicite.
+- La sélection `manual_paste` exige une attestation de l'utilisateur et ne confère aucune autorité externe.
+- La permission `operator_asserted` permet de préparer localement un prompt *manuel*, pas d'activer un fournisseur IA automatiquement. L’interface ne transmet rien.
+- Aucune création de KQ/KP/KA/KS ni écriture vers Kit ou publication.
+- Les vrais connecteurs ne peuvent être `operational` qu'après tests avec les hôtes et droits associés.
+
 ## Security principle
 
 **Schema alignment is not trust. Authentication is not authorization. Transport admission is not semantic validation. A signature is not epistemic recognition.** Maintain these separations even in the zero-transform adapter.

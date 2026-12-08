@@ -90,3 +90,8 @@ If upstream v6/v7/v8/v9/v10 contracts conflict, a receiver's authorization polic
 ## Current implementation note (v0.3.0)
 
 The offline Python CLI/library and in-process security gate are implemented and must pass `python -m pytest -q`. Review `docs/19-IMPLEMENTATION-STATUS.md` before claiming readiness. The new mapping draft is not an approved IK wire profile; all real trust and external transport decisions remain blocked.
+
+<!-- daat-universal-onramp-wiki-2026-11-13 -->
+## 9. Universal onramp extension — target only (2026-11-13)
+
+Consult [26 — Architecture](26-UNIVERSAL-DATA-ONRAMP.md), [27 — Source taxonomy](27-SOURCE-TAXONOMY-AND-REGISTRY.md), [28 — Kintsugi](28-KINTSUGI-OSS-INTEGRATION.md), [30 — Native Kristal standards](30-KRISTAL-STANDARDS-AND-PROVENANCE.md), [32 — Tests](32-TEST-AND-THREAT-PLAN.md) and [33 — Coding roadmap](33-CODING-ROADMAP.md). Do not treat any candidate connector or external PROV-O / RO-Crate representation as a new canonical Kristal format. Use only owner-validated profiles and source rights, with exact pins, negative fixtures and no direct core writes.

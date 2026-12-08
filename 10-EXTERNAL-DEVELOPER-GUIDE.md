@@ -2,6 +2,35 @@
 
 DaaT invites systems to join **without rewriting their internal architecture**. The alignment report describes *integration effort*, not whether their app is good or bad.
 
+## Offline CLI examples (0.4.0 historical implementation)
+
+> Source: `docs/35-OFFLINE-ONRAMP-IMPLEMENTATION-0.4.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Local command examples
+
+Install in an isolated Python environment:
+
+```powershell
+cd C:\mycode\Daat
+python -m pip install -e '.[dev,pdf]'
+python -m daat list-source-families
+python -m daat list-adapters
+python -m daat diagnose-local --help
+```
+
+Prepare a small JSONL/CSV snapshot only if you have rights to do so:
+
+```powershell
+python -m daat prepare-local --root 'C:\mycode\data' --source 'research.jsonl' --kind dataset --family 07 --tenant 'sample-tenant' --actor 'sample-user' --purpose 'local-research' --license 'owner-granted' --rights-acknowledged --out 'C:\mycode\local-preview.json'
+python -m daat verify-local-preview 'C:\mycode\local-preview.json'
+```
+
+Other modes: `--kind pdf --family 08`, `--kind archive --family 09`, `--kind git --family 11 --commit <40-hex-full-SHA>`, `--kind bibliography --family 01`, `--kind acomba --family 13 --record-type invoices`. Check CLI help for flags. A Git source is a **relative directory** under `--root`; other sources are relative files. Network URLs are not accepted by `prepare-local`.
+
+An existing preview is never overwritten without `--replace`. Extracted source data is **not printed** to console; the private file, if requested, is your own responsibility to secure, retain and delete. Do not commit private previews to Git. The `--rights-acknowledged` flag is a **local declaration only**, never proof of a source-owner permission or legal right to redistribute.
+
+For review, write a JSON array of explicit decisions with keys `candidate_id`, `decision` (`submit_to_owner`, `reject`, `defer`), `reason`, then use `daat prepare-review preview.json decisions.json --reviewer ... --purpose ... --out review.json`. This remains a **proposal** even when a reviewer selects `submit_to_owner`.
+
 ## Step 1 — Declare a narrowly scoped capability
 
 Choose one operation, for example `inventory.read` or `order.status.notify`. Describe:

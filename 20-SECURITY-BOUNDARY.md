@@ -2,6 +2,20 @@
 
 **Status:** local code implemented in v0.3.0; owner service deployment **not implemented**. This document does not certify security or replace Konfid/kOA policy and audit.
 
+## Information bridge deny and safe states (0.5.0, source FR)
+
+> Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Interdits et états sûrs
+
+- Ne jamais inférer le droit de divulgation à partir d'un `200 OK`, login ou reçu de stockage.
+- Ne pas contourner un paywall Medium, aspirer une session navigateur ou obtenir des cookies.
+- PhilPapers/OAI = **métadonnées disponibles**, pas texte intégral implicite.
+- La sélection `manual_paste` exige une attestation de l'utilisateur et ne confère aucune autorité externe.
+- La permission `operator_asserted` permet de préparer localement un prompt *manuel*, pas d'activer un fournisseur IA automatiquement. L’interface ne transmet rien.
+- Aucune création de KQ/KP/KA/KS ni écriture vers Kit ou publication.
+- Les vrais connecteurs ne peuvent être `operational` qu'après tests avec les hôtes et droits associés.
+
 ## Security boundary vs semantic compatibility
 
 DaaT is a controlled **external integration PEP**. An aligned external client has a zero semantic-transformation burden but still passes identity, actor, policy, provenance, mapping-contract, and minimal audit checks. Security assurance is **not** a component of the semantic alignment burden score.

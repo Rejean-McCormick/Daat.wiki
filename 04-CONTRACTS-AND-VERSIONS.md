@@ -1,5 +1,18 @@
 # Contracts, naming, compatibility and release rules
 
+## Cross-repository pin observation — V11
+
+Six Interaction Kernel schema IDs shared by the supplied DaaT and Katalyse copies are byte-identical: IK 1.1 `artifact-ref`, `envelope`, `export-manifest`, `receipt`, plus the two 2.0.0 payloads `kristal.artifact.ready` and `kristal.build.request`. All 20 matched schema files (including DaaT packaged resources and native mapping source/target copies) agree within their respective ID groups. This is a scoped pin comparison; the independent Interaction Kernel owner checkout is not supplied, and runtime receipts, authentication, delivery and business authorization are not proved by it.
+
+## A11 reference export is not contract adoption
+
+Use the reference export to discover local schema locations, not to infer production authorization. Preserve exact contract bytes, both IK trees, and owner versions. See [Contract shapes in the snapshot](Snapshot-Contract-Reference).
+
+**Snapshot references:** `docs/39-CONTRACT-CATALOG-A11.md`, `contracts/contract-catalog.a11.json`.
+
+
+> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+
 ## Mandatory existing baseline (SOURCE)
 
 - IK envelope/receipt spec: `ik/1.1` (schema owner: Interaction Kernel).

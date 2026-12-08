@@ -2,6 +2,34 @@
 
 **Status: PROPOSAL.** Existing IK `MappingProfile` Python protocol exposes `id`, `version`, `map_export`. This document designs a safer declarative evolution; implementation MUST preserve the published IK signature through a wrapper, or follow an approved IK contract change.
 
+## Implemented offline scope (0.4.0; separate from the proposal)
+
+> Source: `docs/35-OFFLINE-ONRAMP-IMPLEMENTATION-0.4.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Implemented scope
+
+DaaT 0.4.0 adds a **bounded noncanonical source → evidence → review candidate** path to the existing v0.3 mapping/security/IK-v6 build-boundary library. Its files are native local metadata, not a new Interaction Kernel or Kristal wire schema.
+
+| Capability | Code | Actual boundary |
+|---|---|---|
+| 36 research families and eight-lane catalogue | `catalog.py`, `resources/data/*.csv` | Metadata only; does not grant rights or imply 36 working connectors |
+| Source-shape diagnosis | `diagnosis.py` | Suggestions by extension/magic or `.git`; not semantic classification or permissions |
+| Strict adapter metadata, registry | `registry.py`, `contracts/daat/adapter-manifest.schema.json` | No untrusted code imports; host injects external workers |
+| Explicit selected root and user-rights assertion | `source.py` | This does **not** authenticate source ownership or external API grants |
+| Dataset reader | `connectors/common.py` | UTF-8 CSV/TSV/JSON/JSONL, bounded local snapshots |
+| PDF | `connectors/pdf.py` | Local, optional `pypdf`; no OCR or Docling installed automatically |
+| ZIP archive | `connectors/archive.py` | Local bounded safe entry reader; no extraction or nested ZIP |
+| Git | `connectors/git.py` | Immutable full commit only, read-only `git` plumbing; no fetch/checkout/submodule execution |
+| Bibliography | `connectors/bibliography.py` | **Local authorized metadata** JSON, JSONL, CSV, RIS, OAI/Dublin Core-style XML; no live provider harvesting |
+| Acomba | `connectors/acomba.py` | Typed private **exports** (not direct ODBC/SDK or operational ledger writes) |
+| Candidate classification, optional AI review hook | `candidates.py` | Only noncanonical design hints and explicitly untrusted model suggestions |
+| Local review packet | `review.py` | No Kit approval, semantic identity grant or publication authority |
+| Hosted read provider SPI | `hosted.py` | Only injectable authenticated provider, verifiers, Konfid-shaped policy + audit; no public transport |
+| Private preview writer and integrity inspection | `output.py`, `verification.py` | Local content hash, not a Kristal signature/provenance exporter |
+| SQLite preview intent journal | `journal.py` | Preview metadata only; not an IK outbox or side-effect replay |
+
+**Stable pre-existing functions:** `daat map`, `validate-mapping`, `alignment-report`, `verify-contracts`, `validate-ik`, `validate-build`, and `V6BuildBridge` remain separate v0.3 APIs; source preparation does **not** call the v6 build bridge or reinterpret its restricted sender profile.
+
 ## Why declarative profiles
 
 Foreign systems often differ legitimately in structure, naming, units, enum vocabulary, representation of uncertainty or source authority. A mapping converts only what can be stated and reviewed explicitly. Profile review should be possible without executing arbitrary application code.
