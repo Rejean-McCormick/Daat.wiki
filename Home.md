@@ -1,5 +1,11 @@
 # DaaT — GitHub Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The owner’s 12 December deployment scope explicitly declares zero active internal or external connections.
+>
+> **Version/scope: ** 0.5.0 (local external interoperability boundary). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **Référentiel multilingue :** la cible et le registre des travaux sont distincts des preuves d’implémentation.
 
 - [Architecture multilingue cible](Architecture-multilingue-cible)

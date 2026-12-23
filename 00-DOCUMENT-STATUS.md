@@ -1,5 +1,9 @@
 # Specification precedence and document status
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The deployment policy distinguishes local tools and manual workflows, reference or historical Kristal v6/prototype links, and actual active connections; only the latter count as deployment. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
 
 **Release:** `0.1.0-draft` (2026-10-12)  

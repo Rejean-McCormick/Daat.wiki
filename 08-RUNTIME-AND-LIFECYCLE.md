@@ -1,5 +1,9 @@
 # Runtime lifecycle, delivery and failures
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The source contains a local information-bridge diagnostic and GUI. Their presence or a diagnostic result cannot prove that external or internal services are connected. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Implemented information-bridge scope (0.5.0, source FR)
 
 > Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
