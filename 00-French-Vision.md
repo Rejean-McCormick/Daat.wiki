@@ -1,31 +1,33 @@
-# DaaT — Vision fondatrice (français)
+# DaaT — Founding vision
 
-**DaaT permet l'interopérabilité sans imposer l'uniformité.** Un système externe peut se connecter à l'écosystème tel qu'il est aujourd'hui, en utilisant un adaptateur plus ou moins élaboré. La quantité de transformations nécessaires exprime sa **distance aux contrats natifs** pour une capacité déterminée; elle ne mesure ni sa valeur, ni sa qualité, ni son intelligence.
+English translation of the historical founding statement; the original page slug is retained.
 
-## Principe architectural
+**DaaT enables interoperability without imposing uniformity.** An external system can connect to the ecosystem as it stands, using an adapter of the necessary complexity. The transformations required express its **distance from native contracts** for a specific capability; they measure neither its value, quality nor intelligence.
 
-Les composants internes doivent tendre vers des contrats partagés, explicitement versionnés et testés. Il n'est pas souhaitable de maintenir des traductions internes artificielles : Kristal définit les connaissances, Interaction Kernel transporte les interactions, Orgo orchestre, Ekole gère les apprentissages et leurs preuves, Kontexte définit les situations, SemantiK réalise des formulations contrôlées.
+## Architectural principle
 
-Pour les **systèmes externes**, DaaT reste toujours disponible comme frontière d'entrée : admission, identité et autorisations, contrats, mapping lorsque nécessaire, livraison, références d'artefacts et diagnostic.
+Internal components should converge on shared, explicitly versioned and tested contracts. Artificial internal translations are undesirable: Kristal defines knowledge, Interaction Kernel transports interactions, Orgo orchestrates, Ekole manages learning and its evidence, Kontexte defines situations, and SemantiK produces controlled formulations.
 
-## Trois expériences légitimes
+For **external systems**, DaaT remains available as an entry boundary: admission, identity and permissions, contracts, mapping where required, delivery, artifact references and diagnosis.
 
-1. **Application déjà alignée :** DaaT minimal; aucune transformation sémantique, mais les contrôles de sécurité demeurent.
-2. **Application partiellement alignée :** quelques conversions de structure ou de vocabulaire, explicites et validées.
-3. **Application utilisant une architecture différente :** adaptateur plus étendu, mais participant parfaitement légitime dès lors que ses échanges satisfont les contrats choisis et leurs contrôles.
+## Three legitimate experiences
 
-## L'incitation implicite
+1. **Already aligned application:** minimal DaaT; no semantic transformation, but security controls remain.
+2. **Partially aligned application:** a few explicit, validated structure or vocabulary conversions.
+3. **Application with a different architecture:** a more extensive adapter, but a fully legitimate participant as long as its exchanges satisfy the selected contracts and controls.
 
-Un développeur externe peut constater, version après version, que certaines transformations deviennent inutiles s'il adopte spontanément des représentations déjà compatibles. Il n'y a **ni obligation de se conformer à l'intérieur de son application**, ni pénalité publique pour posséder un DaaT plus élaboré. La mesure doit être reproductible, contextualisée et indépendante du simple nombre de lignes de code.
+## Implicit incentive
 
-## Ce que DaaT n'est pas
+An external developer may find over successive versions that some transformations become unnecessary by voluntarily adopting already compatible representations. There is **no obligation to conform within the application** and no public penalty for using a more extensive DaaT adapter. Measurement must be reproducible, contextual and independent of mere lines of code.
 
-DaaT n'est pas un deuxième Interaction Kernel, un deuxième Kristal, un moteur d'Orgo, un entrepôt de données, un acquéreur de sources ou une autorité sémantique. Il ne peut inventer une identité canonique, reconnaître automatiquement une connaissance, attribuer des droits ou prendre possession de l'état d'une autre application.
+## What DaaT is not
 
-## Statut technique actuel
+DaaT is not a second Interaction Kernel, second Kristal, Orgo engine, data warehouse, source acquirer or semantic authority. It cannot invent a canonical identity, automatically recognize knowledge, grant rights or take ownership of another application's state.
 
-Le snapshot d'Interaction Kernel contient un adaptateur DaaT de référence centré sur Kristal, et des contrats IK existants. Un service générique d'intégration externe complet **n'est pas démontré comme existant**. La documentation technique anglaise de ce dépôt constitue un **plan de construction** à mettre en œuvre et à valider par étapes.
+## Historical technical status
 
-## Formulation à retenir
+At the original source baseline, Interaction Kernel contained a reference DaaT adapter centred on Kristal and existing IK contracts. A complete generic external integration service had not been demonstrated. The English technical documentation was a construction plan to implement and validate in stages. For the current local 0.5.1 evidence, see the current documentation index.
 
-> **DaaT garantit l'interopérabilité sans imposer l'uniformité. La complexité de ses adaptations constitue une mesure contextualisée de l'écart entre les contrats, et une référence de convergence volontaire.**
+## Guiding formulation
+
+> **DaaT guarantees interoperability without imposing uniformity. The complexity of its adaptations provides a contextual measure of distance between contracts and a reference for voluntary convergence.**

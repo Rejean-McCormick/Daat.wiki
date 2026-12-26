@@ -4,25 +4,25 @@
 > **23 December 2026 source update.** The source contains a local information-bridge diagnostic and GUI. Their presence or a diagnostic result cannot prove that external or internal services are connected. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
 
 
-## Implemented information-bridge scope (0.5.0, source FR)
+## Implemented information-bridge scope (0.5.0, translated historical source)
 
 > Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
 
-### Périmètre réellement codé
+### Implemented scope and limits (0.5.0 baseline, retained in 0.5.1)
 
-| Domaine | État exact de 0.5.0 | Limite de confiance |
+| Domain | Local implementation | Trust limit |
 |---|---|---|
-| Profils et voie d'accès | Registre 89/36, décisions déterministes, refus par défaut | 14 plateformes documentées dans le snapshot de recherche; aucune officiellement certifiée |
-| L1 textes/manuels/export | Texte collé, TXT/MD/HTML, bibliographie RIS/JSON/CSV, CSV/TSV/JSON/JSONL, ZIP Medium HTML; PDF optionnel; Office DOCX/XLSX/PPTX/ODT/EPUB et EML | Extraction textuelle approximative pour formats riches; environnement hôte isolé requis pour sources hostiles |
-| L5 Git | Lecteur local existant à commit immuable, borné, sans hooks | Aucun clone/fetch implicite, aucun secret ne doit être traité |
-| L2/L3 réseau | Transport HTTPS explicite et borné, JSON paginé, RSS/Atom, OAI-PMH et tokens de reprise | **Ports génériques**; contrats propriétaires, droits, comptes, endpoints et réseau hôte non qualifiés; pas de navigateur connecté |
-| L4/L6/L7/L8 | Registre, parcours manuels/fédérés et états bloqués explicites | Dumps entreprise, SQL/ERP live, webhooks et custody restent hôtes/propriétaires |
-| Droits et confidentialité | Lire/copier/conserver/transformer/divulguer séparés; expiration/révocation; source omise si non permise | Attestation utilisateur non authentifiée; aucune substitution à Konfid, IAM/PEP ou licence de fournisseur |
-| Corpus | Identité source/révision, locators, fragments/transformations, dédoublonnage exact/candidat | Dédoublonnage sémantique non certifié, extraction pas garantie sans perte |
-| Contexte ChatGPT | Dossier JSON + Markdown + prompt + CSV + rapport de divulgation + empreintes, partage jamais automatique | Schéma **local proposé**, non wire contract IK; SHA-256 n'est pas une signature |
-| Lots et synchro | Partition des prompts, metadata-checkpoints SQLite par tenant et refus de réactivation d'une source révoquée | Ordonnancement propriétaire, CDC, quotas réels, restauration/retrait distant non validés |
-| ChatGPT manuel | Template de réponse JSON, vérification citations exactes, refus d'identités canoniques, correction | Vérifier une citation ne valide ni la vérité d'une interprétation ni le droit réel de partager |
-| Diagnostics | Diagnostic de couverture 89/36 et preuves d'export; tests R1 locaux | DaaT_Diag séparé non actualisé; R2/R3/R4 et GUI Windows nécessitent validation réelle |
+| Profiles and access routes | Registry 89/36, deterministic decisions, default deny | 14 officially documented profiles in the research snapshot; no connector certified |
+| L1 manual text / exports | Pasted text, TXT/MD/HTML, RIS/JSON/CSV bibliography, CSV/TSV/JSON/JSONL, Medium HTML ZIP; optional PDF; DOCX/XLSX/PPTX/ODT/EPUB and EML | Rich-format text extraction is approximate; hostile sources require isolated host environment |
+| L5 Git | Existing bounded local reader, immutable commit, no hooks | No implicit clone/fetch or secret processing |
+| L2/L3 network | Explicit bounded HTTPS transport, paginated JSON, RSS/Atom, OAI-PMH and resumption tokens | Generic ports only; owner contracts, rights, accounts, endpoints and host network unqualified; no signed-in browser |
+| L4/L6/L7/L8 | Registry, manual/federated paths and explicit blocked states | Enterprise dumps, live SQL/ERP, webhooks and custody remain host/owner responsibilities |
+| Rights and privacy | Separate read/copy/retain/transform/disclose decisions; expiry/revocation; disallowed sources omitted | User attestation is not authenticated; no substitute for Konfid, IAM/PEP or provider licenses |
+| Corpus | Source identity/revision, locators, fragments/transformations, exact/candidate deduplication | Semantic deduplication unqualified; extraction not guaranteed lossless |
+| ChatGPT context | JSON + Markdown + prompt + CSV + disclosure report + hashes; sharing never automatic | Proposed local schema, not an IK wire contract; SHA-256 is not a signature |
+| Batches and synchronization | Prompt partitioning, tenant-scoped SQLite metadata checkpoints and refusal to reactivate revoked sources | Owner scheduling, CDC, actual quotas and remote recovery/withdrawal not validated |
+| Manual ChatGPT | JSON response template, exact citation checks, canonical identity refusal, correction | Citation checks do not prove interpretation or actual sharing rights |
+| Diagnostics | Coverage 89/36, export evidence, local R1 tests; Daat_Diag 1.4.2 B21–B25 PASS on 24 December | R2/R3/R4 and Windows GUI visual qualification not demonstrated |
 
 ## Scope
 

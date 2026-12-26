@@ -1,6 +1,6 @@
 # Contract shapes in the snapshot
 
-**Snapshot / référence : 2026-12-07.** Local mapping and information-bridge shapes; prototype/example schemas are not generic IK ingress grants.
+**Reference snapshot: 7 December 2026.** Local mapping and information-bridge shapes; prototype/example schemas are not generic IK ingress grants.
 
 Static extract of checked-in descriptors, not a validator. Nested constraints, references, composed schemas and native behavior must be checked in the original files.
 

@@ -4,7 +4,7 @@
 **DaaT — Wiki**
 
 - [Home](Home.md)
-- [French vision](00-French-Vision.md)
+- [Founding vision (English translation)](00-French-Vision.md)
 
 **Universal onramp — target design (2026-11-13)**
 
@@ -58,14 +58,16 @@
 - [Contributing](CONTRIBUTING.md)
 - [Wiki README](README.md)
 
-### Current snapshot — December 7, 2026
+### Current local code — 24 December 2026
 
-- [Information bridge 0.5.0](Information-Bridge-0.5.0)
+- [Information bridge 0.5.1](Information-Bridge-0.5.0)
+- [Release validation 0.5.1](Release-Validation-0.5.1)
 - [Context Bundles and rights](Context-Bundles-and-Rights)
 
-**Actualisation — décembre 2026**
+**Documentation update — December 2026**
 
-- [Architecture multilingue cible](Architecture-multilingue-cible)
+- [Target multilingual architecture](Architecture-multilingue-cible)
+- [Multilingual adaptation register](Registre-adaptations-multilingues)
 
 - [Contract shapes in the snapshot](Snapshot-Contract-Reference)
 

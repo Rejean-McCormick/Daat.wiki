@@ -1,39 +1,31 @@
-# Daat — architecture multilingue
+> English translation of the owner target-design snapshot of 7 December 2026.
 
-> **Reprise documentaire du snapshot du 7 décembre 2026** — source propriétaire : `docs/MULTILINGUE_ARCHITECTURE.md`. Architecture **cible**, non preuve d’implémentation. Le code, les contrats et les résultats datés restent applicables dans leurs périmètres.
+# DaaT — Target multilingual architecture
 
-**Guide de développement — système cible achevé.** Ce document spécifie le fonctionnement de ce dépôt, indépendamment du niveau d’implémentation actuel. Le registre [Registre des adaptations multilingues](Registre-adaptations-multilingues) sépare les travaux et vérifications; les preuves et contrats historiques restent valides dans leur périmètre. Référence inter-dépôts : kOA Digital Ecosystem, `docs/2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_MULTILINGUE_REFERENCE.md`.
+**Development guide — completed target design, not an implementation claim.** Adaptation tasks and verification remain separate in the [multilingual adaptation register](Registre-adaptations-multilingues). Historical evidence and contracts remain valid within their stated scope. Cross-repository reference: kOA Digital Ecosystem, `docs/2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_MULTILINGUE_REFERENCE.md`.
 
-## Rôle et frontières
+## Role and boundaries
 
-**Admission et mapping.** Admet et mappe des sources selon profils; conserve textes, langue source, IDs et provenance, rapprochements candidats; aucune autorité canonique ou lexicale nouvelle.
+**Admission and mapping.** Admit and map sources according to profiles; preserve text, source language, IDs, provenance and candidate matches. No new canonical or lexical authority is created.
 
-Interfaces et partenaires : IK, Kristals, diK, EncyKlopedia. Ces liens sont logiques; aucun couplage réseau ou appel direct à tous les systèmes n’est imposé. Les contrats propriétaires, épinglés et adaptés explicitement, régissent les échanges.
+Interfaces and partners: IK, Kristals, diK and EncyKlopedia. These are logical relationships; no mandatory network coupling or direct calls to every system are implied. Owner contracts, explicitly pinned and adapted, govern exchanges.
 
-## Contrat multilingue commun
+## Common multilingual contract
 
-**La langue est une représentation, pas une identité.** Les objets, assertions, rôles, règles, références et autorisations gardent les mêmes identifiants et révisions lors d’un changement de langue. Les applications distinguent : (1) locale d’interface et messages, (2) langue des connaissances et termes (diK), (3) langue des textes sources, (4) langue de réalisation grammaticale ou éditoriale (SemantiK/GF/Spek). Ces quatre dimensions peuvent différer. Les libellés d'interface propres à un produit restent dans ses ressources i18n, non dans un dictionnaire sémantique concurrent.
+**Language is a representation, not an identity.** Objects, assertions, roles, rules, references and permissions retain their IDs and revisions when language changes. Distinguish: (1) UI locale and messages, (2) knowledge/term language (diK), (3) source text language, (4) grammatical or editorial realization language (SemantiK/GF/Spek). These dimensions may differ. Product-specific UI labels belong in its i18n resources, not a competing semantic dictionary.
 
-Les profils sont **6 langues** (`fr en es it fi de`), **14 langues** (les six + `nl sv da no nn et af pt`), **80 langues** (sélection configurable) et **Toutes les langues**. Les profils applicatifs sont des engagements explicites par surface, pas des plafonds techniques. Une application peut consommer plus de langues si son contrat, ses ressources et ses gates le permettent. Les profils de compilation de diK ne portent pas les noms des applications. `mul` est hors quota, `nb` est un code auxiliaire de `no` et `nn` reste distinct. Les variantes et systèmes d'écriture sont conservés; le code source exact et la locale normalisée autorisée restent traçables. UTF-8, BCP 47 pour les locales applicatives, gestion du sens d'écriture, formatage des nombres/dates/unités, tri et recherche adaptés; ne jamais utiliser la forme normalisée comme preuve d'identité.
+Profiles are **6 languages** (`fr en es it fi de`), **14 languages** (the six plus `nl sv da no nn et af pt`), **80 languages** (configurable selection), and **all languages**. Application profiles are explicit commitments per surface, not technical ceilings. Applications may consume additional languages when their contracts, resources and gates allow it. diK compilation profiles do not bear application names. `mul` is outside quotas; `nb` is an auxiliary code for `no`, and `nn` remains distinct. Preserve variants and scripts; retain traceability of the exact source code and authorized normalized locale. Use UTF-8, BCP 47 application locales, direction handling, localized number/date/unit formatting, sorting and search. Never treat a normalized form as identity evidence.
 
-Pour une référence sémantique, l'adaptateur diK résout : libellé exact préféré selon la politique de provenance → variante autorisée (dont `no`→`nb`, `mul` uniquement si générique applicable) → `en` en italique dans un affichage non anglais → absence explicite. Le résultat conserve identité complète, révision, langue demandée, langue effective, mode, type de valeur, provenance, statut et droits. La présence d'un alias ou d'une description ne vaut pas libellé préférentiel. L'anglais de repli n'est jamais stocké comme traduction locale. Une ressource non compilée, un accès refusé, une indisponibilité E/S et une véritable lacune ne sont pas synonymes. Les valeurs structurées (dates, mesures, coordonnées, références, identifiants, `novalue`/`somevalue`) ont leur propre rendu; on ne leur invente pas des mots. Le repli lexical ne s'applique pas aux phrases ou documents entiers : une réalisation absente bloque sa publication ou apparaît explicitement indisponible.
+For semantic references, the diK adapter resolves: exact preferred label under provenance policy → authorized variant (including `no`→`nb`, `mul` only where generic is applicable) → italicized `en` in a non-English display → explicit absence. The result retains full identity, revision, requested/effective language, mode, value type, provenance, status and rights. An alias or description is not a preferred label. English fallback is never stored as a local translation. Uncompiled resources, denied access, I/O unavailability and genuine gaps are distinct. Structured values (dates, measures, coordinates, references, IDs, `novalue`/`somevalue`) have their own rendering; do not invent words. Lexical fallback does not apply to whole sentences or documents: missing realization blocks publication or is explicitly unavailable.
 
-Les textes attestés, curatés, reconstruits, candidats et générés restent distincts; liens exacts de même sens réutilisables sans revue répétitive, homographes non assimilés. Les clés de cache et manifests épinglent identité, révisions, langue, politique, périmètre et version du dictionnaire. En mode public ou hors ligne, utiliser une projection autorisée, minimale, immuable; aucun accès direct à une base privée et aucune publication implicite. Les identifiants d'erreur, les décisions de sécurité et les calculs sont indépendants de leur formulation humaine.
+Attested, curated, reconstructed, candidate and generated texts remain distinct; exact same-meaning links may be reused without repeated review, but homographs are not equated. Cache keys and manifests pin identity, revisions, language, policy, scope and dictionary version. Public or offline mode uses an authorized, minimal, immutable projection; no direct private-database access or implicit publication. Error identifiers, security decisions and computations are independent of their human wording.
 
-## Critères d’acceptation du dépôt
+## Repository acceptance criteria
 
-Tester mapping d'homonymes et valeurs localisées, refus d'une équivalence non étayée et reçus traçables.
+Test homograph mapping and localized values, rejection of unsupported equivalence and traceable receipts. Each language has independent resources and qualification tests; contract tests alone certify neither a language nor a release.
 
-Les ressources et tests de qualification de chaque langue sont indépendants; les tests de contrat ne certifient pas à eux seuls une langue ni une release.
+## Owner documents to read
 
-## Documents propriétaires à lire
-
-- `AGENTS.md`
-- `README.md`
-- `docs/ai/AI_CONTEXT.md`
-- `docs/ai/INDEX.md`
-- `docs/03-ARCHITECTURE.md`
-- `docs/04-CONTRACTS-AND-VERSIONS.md`
-- `docs/DIK_ARCHITECTURE_CIBLE_2026-11-28.md`
-- `wiki/03-ARCHITECTURE.md`
-- `wiki/04-CONTRACTS-AND-VERSIONS.md`
+- `AGENTS.md`, `README.md`, `docs/ai/AI_CONTEXT.md`, `docs/ai/INDEX.md`
+- `docs/03-ARCHITECTURE.md`, `docs/04-CONTRACTS-AND-VERSIONS.md`
+- `docs/DIK_ARCHITECTURE_CIBLE_2026-11-28.md`, `wiki/03-ARCHITECTURE.md`, `wiki/04-CONTRACTS-AND-VERSIONS.md`

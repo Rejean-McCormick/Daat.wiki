@@ -4,7 +4,7 @@
 > **23 December 2026 source update.** DaaT owns the external interoperability boundary and source custody/handoffs, not internal ecosystem governance or canonical semantic admission. Existing historical contracts are retained as history, not mandatory active integrations. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
 
 
-> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+> **Current code — 0.5.1 (24 December 2026):** See [Local information bridge](Information-Bridge-0.5.0), [Context Bundles and rights](Context-Bundles-and-Rights) and [0.5.1 validation](Release-Validation-0.5.1). Earlier baseline and target specifications below remain historical or proposed; they do not prove deployment or owner-approved connectivity.
 
 The v0.1 Markdown specifications remain design guidance; v0.3 now ships an **offline Python library/CLI with injected security enforcement**. This file supersedes earlier statements that the repository contains no code, but does not imply deployment readiness.
 
@@ -37,7 +37,7 @@ The v0.1 Markdown specifications remain design guidance; v0.3 now ships an **off
 
 ## Release qualification
 
-Current state: `security_boundary_alpha` plus an **in-process synthetic IK/native interaction**. Track C4 in `docs/09-CONFORMANCE-AND-TESTS.md` is **not passed**, as it requires running real owner integrations. No production certification is claimed.
+Historical v0.3.0 state: `security_boundary_alpha` plus an **in-process synthetic IK/native interaction**. Track C4 in `docs/09-CONFORMANCE-AND-TESTS.md` is **not passed**, as it requires running real owner integrations. No production certification is claimed.
 
 ## v0.3 security implementation summary
 

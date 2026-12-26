@@ -4,7 +4,7 @@
 > **23 December 2026 source update.** The deployment policy distinguishes local tools and manual workflows, reference or historical Kristal v6/prototype links, and actual active connections; only the latter count as deployment. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
 
 
-> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+> **Current code — 0.5.1 (24 December 2026):** See [Local information bridge](Information-Bridge-0.5.0), [Context Bundles and rights](Context-Bundles-and-Rights) and [0.5.1 validation](Release-Validation-0.5.1). Earlier baseline and target specifications below remain historical or proposed; they do not prove deployment or owner-approved connectivity.
 
 **Release:** `0.1.0-draft` (2026-10-12)  
 **Nature:** historical v0.1 specification baseline; v0.3.0 offline Python library/CLI status is recorded in [19](19-IMPLEMENTATION-STATUS.md).

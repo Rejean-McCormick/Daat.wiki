@@ -1,20 +1,18 @@
 # DaaT — GitHub Wiki
 
 <!-- koa-wiki-source-review-20261223:begin -->
-> **Source review — 23 December 2026.** The owner’s 12 December deployment scope explicitly declares zero active internal or external connections.
->
-> **Version/scope: ** 0.5.0 (local external interoperability boundary). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+> **Current release candidate — 0.5.1 (24 December 2026).** The owner’s 12 December deployment declaration reports zero active internal or external connections, not a network measurement. See [0.5.1 validation](Release-Validation-0.5.1) and [historical source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
 <!-- koa-wiki-source-review-20261223:end -->
 
-> **Référentiel multilingue :** la cible et le registre des travaux sont distincts des preuves d’implémentation.
+> **Multilingual architecture:** target design and work register are separate from implementation evidence.
 
-- [Architecture multilingue cible](Architecture-multilingue-cible)
+- [Target multilingual architecture](Architecture-multilingue-cible) · [Adaptation register](Registre-adaptations-multilingues)
 
-**Interopérabilité sans uniformité obligatoire.** DaaT est la frontière de mapping et d’admission de sources externes vers les contrats autorisés de l’écosystème kOA.
+**Interoperability without mandatory uniformity.** DaaT is the mapping and admission boundary for external sources under authorized kOA ecosystem contracts.
 
-**Current snapshot: 0.5.0 — local information bridge candidate (December 7, 2026).** The local Studio and CLI build rights-filtered source-grounded Context Bundles, verify exports and review manually supplied JSON answers. The earlier 0.4.x offline paths remain available. No deployed IK service, automatic ChatGPT transfer, owner approval, Kristal admission or publication. The 89 profiles / 36 families are a research registry, not operational connector certification.
+**Current local information bridge candidate: 0.5.1 (24 December 2026).** The local Studio and CLI build rights-filtered source-grounded Context Bundles, verify exports and review manually supplied JSON answers. The earlier 0.4.x offline paths remain available. No deployed IK service, automatic ChatGPT transfer, owner approval, Kristal admission or publication. The 89 profiles / 36 families are a research registry, not operational connector certification.
 
-- [[Information-Bridge-0.5.0]] — current local workflow and operator guide.
+- [Local information bridge — 0.5.1](Information-Bridge-0.5.0) — current workflow and operator guide (stable historical page URL).
 - [[Context-Bundles-and-Rights]] — artifacts, review and trust boundaries.
 
 ## Architecture reading path
@@ -35,6 +33,8 @@
 - [36 source-family landscape](35-SOURCE-FAMILY-LANDSCAPE.md)
 
 ## Actual implementation and hard boundaries
+
+- [0.5.1 release validation](Release-Validation-0.5.1) — latest dated local campaign, seven PASS, two WARN, zero FAIL.
 
 - [Historical implementation status — v0.3.0](19-IMPLEMENTATION-STATUS.md)
 - [Admission/security](20-SECURITY-BOUNDARY.md)

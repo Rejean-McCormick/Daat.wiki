@@ -1,8 +1,8 @@
 # DaaT Wiki — documentation mirror and development reference
 
-> **December 7, 2026 — current source 0.5.0:** See [[Information-Bridge-0.5.0]] and [[Context-Bundles-and-Rights]] for the local information bridge. The baseline and target specification below retain their original scope; they do not prove a deployed service or owner-approved connectors.
+> **Current code — 0.5.1 (24 December 2026):** See [Local information bridge](Information-Bridge-0.5.0), [Context Bundles and rights](Context-Bundles-and-Rights) and [0.5.1 validation](Release-Validation-0.5.1). Earlier baseline and target specifications below remain historical or proposed; they do not prove deployment or owner-approved connectivity.
 
-**Current baseline:** offline DaaT v0.3.0 library/CLI; [19 — Implementation status](19-IMPLEMENTATION-STATUS.md). **Universal onramp:** `TARGET_DESIGN`; pages [26–35](26-UNIVERSAL-DATA-ONRAMP.md).
+**Historical baseline:** offline DaaT v0.3.0 library/CLI; current local code: 0.5.1; [19 — Implementation status](19-IMPLEMENTATION-STATUS.md). **Universal onramp:** `TARGET_DESIGN`; pages [26–35](26-UNIVERSAL-DATA-ONRAMP.md).
 
 This repository mirrors the owner DaaT documentation for reading. The source of truth for implementation lives in [Rejean-McCormick/Daat](https://github.com/Rejean-McCormick/Daat); approved upstream owners retain contract authority. Neither this wiki nor the documentation pack authorizes a new IK ingress or a Kristal publication.
 

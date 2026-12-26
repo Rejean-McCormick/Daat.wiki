@@ -1,14 +1,14 @@
 # Operations, observability and rollback
 
-## Local execution and inspection (0.5.0, source FR)
+## Local execution and inspection (0.5.0, translated historical source)
 
 > Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
 
-### Exécuter et inspecter
+### Run and inspect
 
-Sous Windows, double-cliquer sur `LANCER_DAAT_PONT_INFORMATION.pyw` dans `C:\mycode\Interaction-Kernel\Daat`. Python/Tkinter doivent être installés; `pythonw.exe` évite la console de lancement. Ajouter les sources dans l'onglet **Sources**, confirmer explicitement les permissions, fournir la question et choisir le dossier de sortie. L’application ne contacte pas Medium, PhilPapers, ChatGPT ou un autre serveur et ne recueille aucune session de navigateur.
+On Windows, open `LANCER_DAAT_PONT_INFORMATION.pyw` under `C:\mycode\Interaction-Kernel\Daat`. Python/Tkinter must be installed; `pythonw.exe` avoids the launch console. Add sources in the Sources tab, explicitly confirm permissions, enter the question and choose an output directory. The local application does not contact Medium, PhilPapers, ChatGPT or any other server and does not capture browser sessions.
 
-CLI dans le dépôt après installation (`pip install -e '.[dev,pdf]'` ; `pypdf` optionnel) :
+CLI in the installed checkout (`pip install -e '.[dev,pdf]'`; `pypdf` is optional):
 
 ```bash
 python -m daat.information_bridge.cli catalog --query phil
@@ -20,7 +20,7 @@ python -m daat.information_bridge.cli response-template --dir /tmp/daat-demo-exp
 python -m daat.information_bridge.cli build-batch --job examples/information-bridge/example-job.json --root examples/information-bridge --out /tmp/daat-demo-shards
 ```
 
-L'exemple utilise **uniquement des données fictives**, avec déclarations de droits fictives. Il ne doit jamais servir comme preuve de permission pour une vraie publication. Sur Windows, remplacer `/tmp` par un dossier de sortie choisi **hors du dépôt**; chaque export demande un dossier neuf. La GUI collecte directement la sélection en mémoire; elle n’enregistre pas le texte collé dans un manifeste temporaire. Elle prend aussi en charge l’ajout multi-fichiers avec droits explicitement déclarés, la vérification de la réponse JSON de ChatGPT, un prompt de correction et l’export local d’un audit non canonique. Chaque dossier exporte en plus `feedback.json` et `FEEDBACK-DAAT.md` pour les constats actionnables.
+The example uses **only fictitious data and rights declarations**. It must never serve as proof of permission for real publication. On Windows, replace `/tmp` with a chosen output directory **outside the repository**; each export requires a fresh directory. The GUI collects the selection directly in memory, without saving pasted text to a temporary manifest. It also supports multifile input with explicitly declared rights, ChatGPT JSON answer verification, correction prompts and local export of noncanonical review evidence. Each export includes `feedback.json` and `FEEDBACK-DAAT.md` for actionable findings.
 
 ## Default footprint
 

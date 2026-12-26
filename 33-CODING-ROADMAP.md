@@ -4,36 +4,36 @@
 **Execution posture:** preserve existing DaaT v0.3.0 functionality; deliver narrow, testable steps; never present external connectors or v11 support as existing.  
 **Owner approval:** this roadmap is a proposed order of work, not authorization to change another repository's canonical schema.
 
-## 0.5.0 implementation matrix (source FR)
+## 0.5.0 implementation matrix (translated historical source)
 
 > Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
 
-### Matrice de 20 chantiers (livraison unique)
+### Matrix of 20 workstreams (single-delivery plan)
 
-Les **160 tâches** du plan restent le backlog de la cible et les **674 cas** sa matrice de tests de conception. La suite `tests/test_information_bridge.py` et la régression historique sont de vrais tests exécutés. Une tâche du backlog ne devient pas `DONE` simplement parce qu'une abstraction de code existe.
+The **160 tasks** remain the target backlog and the **674 cases** remain its design test matrix. `tests/test_information_bridge.py` and historical regression tests are actual tests; a code abstraction alone does not close a backlog item.
 
-| Chantier | Implémentation locale | Qualification externe |
+| Workstream | Local implementation | External qualification |
 |---|---|---|
-| W01 profils/recherche | Présente | Catalogage ≠ accès fournisseur |
-| W02 choix et preuve d'accès | Présente, fail-closed | Autorisation hôte manquante |
-| W03 ports et adaptateurs | Locaux + ports génériques | Adapters propriétaires en attente |
-| W04 import manuel/exports | Présent | UX Windows à certifier |
-| W05 flux RSS/OAI | Parser/transport présent | Sandboxes fournisseurs manquantes |
-| W06 API REST/JSON | Port générique et pagination | APIs réelles sous contrats manquants |
-| W07 Git/documents | Lecteurs locaux présents | Isolation hostile à certifier |
-| W08 ERP/bases | Export local existant | Lecture SQL/ERP hôte non qualifiée |
-| W09 custody/Médiathèque | Références et limites documentées | Échanges bilatéraux non qualifiés |
-| W10 normalisation | Records/texte et transformations locales | Qualité métier/multimodale à valider |
-| W11 provenance | Références, révisions, fragments, digests | Attestation fournisseur non obtenue |
-| W12 dédoublonnage | Exact/candidats | Match sémantique à approuver |
-| W13 droits/disclosure | Refus explicite, expiration, exclusions | Konfid/IAM/PEP non branchés |
-| W14 Context Bundle | Export/validation/shards présents | Contrat local proposé |
-| W15 prompts et IA | Manuel/JSON audité | API IA et partage hôte non qualifiés |
-| W16 revoir et feedback | Validation citations + rapport | Collab multiuser non présente |
-| W17 checkpoint/reprise | Local SQLite métadonnées | Orgo/owners à intégrer |
-| W18 interface et distribution | CLI + Tkinter + .pyw | Windows GUI non validée visuellement |
-| W19 diagnostic | `diagnose`, manifeste/intégrité | DaaT_Diag propriétaire non mis à jour |
-| W20 acceptation R4 | Tests R1 synthétiques et régression | **NON TERMINÉ** : sécurité, charges, vrais comptes et contrats bilatéraux |
+| W01 profiles/research | Present | Cataloguing is not provider access |
+| W02 selection/access proof | Present, fail-closed | Host authorization missing |
+| W03 ports/adapters | Local + generic ports | Owner adapters pending |
+| W04 manual import/exports | Present | Windows UX not visually certified |
+| W05 RSS/OAI | Parser/transport present | Provider sandboxes missing |
+| W06 REST/JSON | Generic port and pagination | Real contracted APIs missing |
+| W07 Git/documents | Local readers | Hostile-code isolation not qualified |
+| W08 ERP/databases | Local export exists | Host SQL/ERP reading not qualified |
+| W09 custody/Médiathèque | References and boundaries documented | Bilateral exchanges unqualified |
+| W10 normalization | Local records/text and transformations | Business/multimodal quality to validate |
+| W11 provenance | References, revisions, fragments, digests | Provider attestation not obtained |
+| W12 deduplication | Exact/candidate | Semantic matches require approval |
+| W13 rights/disclosure | Explicit denial, expiry, exclusions | Konfid/IAM/PEP not connected |
+| W14 Context Bundle | Export/validation/shards present | Proposed local contract |
+| W15 prompts and AI | Manual/audited JSON | AI API and host sharing unqualified |
+| W16 review/feedback | Citation checks and report | Multiuser collaboration absent |
+| W17 checkpoint/recovery | Local SQLite metadata | Orgo/owner integrations pending |
+| W18 UI/distribution | CLI + Tkinter + .pyw | Windows GUI visual validation pending |
+| W19 diagnostics | `diagnose`, manifest/integrity; Daat_Diag 1.4.2 local campaign verified 24 December | External qualification unfulfilled |
+| W20 R4 acceptance | Synthetic R1 and regression | **NOT COMPLETE:** security, load, real accounts and bilateral contracts |
 
 ## 1. Decisions fixed for the implementation design
 

@@ -4,14 +4,10 @@ Navigation index of pages available after applying the cumulative overlay. Listi
 
 [Home](Home)
 
-## Pages without detected incoming links
-
-- [Information-Bridge-0.5.0](Information-Bridge-0.5.0)
-
 ## All pages
 
 - [00-DOCUMENT-STATUS](00-DOCUMENT-STATUS)
-- [00-French-Vision](00-French-Vision)
+- [Founding vision (English translation)](00-French-Vision)
 - [01-SOURCE-BASELINE](01-SOURCE-BASELINE)
 - [02-VISION-AND-INVARIANTS](02-VISION-AND-INVARIANTS)
 - [03-ARCHITECTURE](03-ARCHITECTURE)
@@ -52,11 +48,13 @@ Navigation index of pages available after applying the cumulative overlay. Listi
 - [ADR-0003-IK-PROFILE-GOVERNANCE](ADR-0003-IK-PROFILE-GOVERNANCE)
 - [ADR-0004-UNIVERSAL-ONRAMP-KINTSUGI](ADR-0004-UNIVERSAL-ONRAMP-KINTSUGI)
 - [AGENTS](AGENTS)
-- [Architecture-multilingue-cible](Architecture-multilingue-cible)
+- [Target multilingual architecture](Architecture-multilingue-cible)
 - [Context-Bundles-and-Rights](Context-Bundles-and-Rights)
 - [CONTRIBUTING](CONTRIBUTING)
 - [Home](Home)
-- [Information-Bridge-0.5.0](Information-Bridge-0.5.0)
+- [Information bridge 0.5.1](Information-Bridge-0.5.0)
+- [Release validation 0.5.1](Release-Validation-0.5.1)
+- [Historical source review — 23 December 2026](Etat-du-snapshot-2026-12-23)
 - [README](README)
-- [Registre-adaptations-multilingues](Registre-adaptations-multilingues)
+- [Multilingual adaptation register](Registre-adaptations-multilingues)
 - [Snapshot-Contract-Reference](Snapshot-Contract-Reference)

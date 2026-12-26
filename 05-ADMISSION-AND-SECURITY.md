@@ -1,18 +1,18 @@
 # Admission, authorization, trust and privacy
 
-## Admission versus information-bridge decisions (source FR)
+## Admission versus information-bridge decisions (translated historical source)
 
 > Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
 
-### Interdits et états sûrs
+### Prohibited behavior and safe states
 
-- Ne jamais inférer le droit de divulgation à partir d'un `200 OK`, login ou reçu de stockage.
-- Ne pas contourner un paywall Medium, aspirer une session navigateur ou obtenir des cookies.
-- PhilPapers/OAI = **métadonnées disponibles**, pas texte intégral implicite.
-- La sélection `manual_paste` exige une attestation de l'utilisateur et ne confère aucune autorité externe.
-- La permission `operator_asserted` permet de préparer localement un prompt *manuel*, pas d'activer un fournisseur IA automatiquement. L’interface ne transmet rien.
-- Aucune création de KQ/KP/KA/KS ni écriture vers Kit ou publication.
-- Les vrais connecteurs ne peuvent être `operational` qu'après tests avec les hôtes et droits associés.
+- Never infer disclosure rights from a `200 OK`, login or storage receipt.
+- Do not bypass a Medium paywall, capture a browser session or obtain cookies.
+- PhilPapers/OAI = **available metadata**, not implied full-text access.
+- The `manual_paste` option requires a user attestation and grants no external authority.
+- The `operator_asserted` permission permits local preparation of a *manual* prompt, not automatic activation of an AI provider. The interface transmits nothing.
+- No creation of KQ/KP/KA/KS, writes to Kit or publication.
+- Real connectors may be marked `operational` only after testing with their hosts and associated rights.
 
 ## Security principle
 

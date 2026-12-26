@@ -1,28 +1,28 @@
 # 27 — Source taxonomy, integration lanes and adapter catalogue
 
 **Status:** `TARGET_DESIGN`; catalog entries are research candidates, not supported connectors.  
-**Companion inventory:** [36 source families](35-SOURCE-FAMILY-LANDSCAPE.md) (research-derived, French labels, advisory priorities).  
+**Companion inventory:** [36 source families](35-SOURCE-FAMILY-LANDSCAPE.md) (research-derived, advisory priorities).  
 **Binding contract:** DaaT mapping profiles remain governed by [06 — Mapping profiles](06-MAPPING-PROFILES.md); this catalogue does not define a new IK profile.
 
-## Platform registry research maturity (source FR)
+## Platform registry research maturity (translated historical source)
 
 > Source: `docs/37-PLATFORM-ACCESS-REGISTRY.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
 
-### Décision de conception : plusieurs chemins par plateforme
+### Design decision: multiple routes per platform
 
-L'utilisateur choisit sa source. Un logiciel propriétaire de collecte/connexion ou un utilisateur authentifié obtient *seulement ce qu'il est autorisé à lire et partager*. DaaT reçoit des références et des propositions bornées, sans voler une session, scraper une paywall ou s'approprier les originaux. Quand la source n'offre que des métadonnées, la boucle ChatGPT produit des propositions *sur ces métadonnées*, jamais une lecture imaginaire du texte complet.
+The user selects the source. An owner-controlled acquisition client or authenticated user obtains *only the material they may read and share*. DaaT receives bounded references and proposals without stealing sessions, bypassing paywalls or taking custody of originals. When a source provides only metadata, the ChatGPT loop makes proposals *about that metadata*, never claims to have read the full text.
 
-| Priorité de sélection | Voie d'acquisition | Utilisation |
+| Selection priority | Acquisition route | Use |
 |---|---|---|
-| 1 | API/harvesting sous droits explicites | Découverte, métadonnées, lots et synchronisation sans copie manuelle |
-| 2 | RSS/Atom et notifications | Surveillance de nouveaux items; souvent résumés seulement |
-| 3 | Exports de compte/collection (ZIP/JSON/RIS/CSV) | Lots autorisés; idéal pour auteurs, bibliographies et archives personnelles |
-| 4 | Référence fédérée | Garder le contenu chez le propriétaire quand la copie est inutile/interdite |
-| 5 | Fichier, extrait ou copier-coller remis par utilisateur | Mode universel de repli, jamais un contournement de droits |
+| 1 | API/harvesting under explicit rights | Discovery, metadata, batches and synchronization without manual copying |
+| 2 | RSS/Atom and notifications | New-item monitoring; often summaries only |
+| 3 | Account/collection exports (ZIP/JSON/RIS/CSV) | Authorized batches, especially authors, bibliographies and personal archives |
+| 4 | Federated reference | Keep content with the owner when copying is unnecessary or forbidden |
+| 5 | User-supplied file, excerpt or pasted text | Universal fallback, never a rights bypass |
 
-### Maturité des entrées
+### Entry maturity
 
-`official_docs_checked` signifie que des documents officiels définissant **au moins une voie** ont été consultés, **pas** que chacune des voies du profil a été vérifiée ni qu'une API est actuellement accessible depuis l'installation. `candidate_requires_verification` est un candidat d'architecture non confirmé ici. Le champ `access_paths[].doc_status` aide à éviter de considérer un export ou une connexion comme déjà qualifié. Le champ `daat_connector_status` reste `not_certified` pour tous.
+`official_docs_checked` means official documentation defining **at least one route** was consulted, not that every route was verified or an API is accessible from the installation. `candidate_requires_verification` is an unconfirmed design candidate. `access_paths[].doc_status` prevents treating exports or connections as already qualified. `daat_connector_status` remains `not_certified` for every profile.
 
 ## 1. Eight reusable access lanes
 

@@ -3,7 +3,7 @@
 **Status:** `TARGET_DESIGN` / `USER_DECIDED` product direction; not an adopted IK external ingress profile, not operational readiness.  
 **Date:** 2026-11-13. **Scope:** DaaT (`daat`) as the user-facing starting point for external data participation in kOA.  
 **Precedence:** approved owner contracts/ADRs > approved DaaT ADRs > this target design > illustrative examples.  
-**Reality check:** [19 — Implementation status](19-IMPLEMENTATION-STATUS.md) records the v0.3.0 historical offline library/CLI. The current 0.5.0 information-bridge candidate is a distinct local path with rights-bound source selection and noncanonical Context Bundles; consult the current status and bridge pages from [Home](Home). No deployed connectors or external admission are inferred.
+**Reality check:** [19 — Implementation status](19-IMPLEMENTATION-STATUS.md) records the v0.3.0 historical offline library/CLI. The current 0.5.1 information-bridge candidate is a distinct local path with rights-bound source selection and noncanonical Context Bundles; consult the current status and bridge pages from [Home](Home). No deployed connectors or external admission are inferred.
 
 ## Offline implementation and constraints (0.4.0)
 

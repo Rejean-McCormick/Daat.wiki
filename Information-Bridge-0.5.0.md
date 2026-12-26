@@ -1,4 +1,6 @@
-# DaaT 0.5.0 — local information bridge
+# DaaT 0.5.1 — local information bridge
+
+The page URL is retained for existing links. Version 0.5.1 adds the package version and dated owner deployment declaration to the readiness report; it does not add a provider connection. See [release validation](Release-Validation-0.5.1).
 
 **Pre-production local candidate, not a deployed IK runtime.** DaaT provides a non-Kristal workflow for preparing source-grounded ChatGPT context. The source registry has 89 research profiles in 36 families; this is not 89 working or owner-approved integrations.
 
@@ -47,7 +49,7 @@ The build result declares `disclosed: false`, `authority: none`, and `review: re
 
 ## Qualification
 
-The 0.5.0 changelog reports 357 local tests; this is historical reported evidence, not a rerun of this snapshot or certification of the external profiles. Legacy 0.4.x tools are retained but not invoked by the new workflow. See [[Context-Bundles-and-Rights]].
+The 0.5.0 changelog reports 357 local tests; the 24 December 0.5.1 campaign is documented separately on [the validation page](Release-Validation-0.5.1); this is historical reported evidence, not a rerun of this snapshot or certification of the external profiles. Legacy 0.4.x tools are retained but not invoked by the new workflow. See [[Context-Bundles-and-Rights]].
 
 ## Snapshot sources
 

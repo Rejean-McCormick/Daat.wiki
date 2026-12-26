@@ -2,13 +2,13 @@
 
 **Status:** `TARGET_DESIGN`; supplements the existing [09 conformance](09-CONFORMANCE-AND-TESTS.md) and [23 trust matrix](23-THREAT-AND-TRUST-MATRIX.md). It does not claim that these tests already exist or passed.
 
-## 0.5.0 recorded qualification (source FR)
+## 0.5.0 recorded qualification (translated historical source)
 
 > Source: `docs/pont-information/IMPLEMENTATION-0.5.0.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
 
 ### Statut de validation
 
-Voir `RELEASE-VALIDATION-0.5.0.md` à la racine pour les tests effectivement exécutés, les résultats de l'export synthétique et les vérifications de manifeste. Une sortie `PASS` locale ne transforme pas un test R1 en essai R4.
+See the owner repository’s `RELEASE-VALIDATION-0.5.0.md` for historically executed tests, synthetic export results and manifest checks. A local `PASS` does not turn an R1 test into R4 acceptance. See [0.5.1 validation](Release-Validation-0.5.1) for the latest campaign.
 
 ## 1. Tiered evidence policy
 

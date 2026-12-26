@@ -1,5 +1,7 @@
 # Source review — 23 December 2026
 
+> Historical source review: superseded as a current-version pointer by [24 December 0.5.1 validation](Release-Validation-0.5.1), not rewritten as new evidence.
+
 **Daat — 0.5.0 (local external interoperability boundary)**
 
 The owner’s 12 December deployment scope explicitly declares zero active internal or external connections.
